@@ -10,3 +10,4 @@ Esta carpeta contiene los códigos utilizados para el procosamiento y análisis 
 - Estadistica descriptive.
 - Estadistica inferencial.
 - Generación de tablas y gráficos
+  
