@@ -1,31 +1,72 @@
-# Sistematización de Metodos Estadisticos
-## Descripción del proyecto
+# Sistematización de Métodos Estadísticos
+**Universidad Privada San Juan Bautista**  
+**Escuela Profesional de Medicina Humana**
 
-Repositorio destinado a la documentación del proceso de análisis de datos mediante métodos estadísticos, utilizando documentos reproducibles.
+## Información académica
+| Campo | Descripción |
+| :--- | :--- |
+| **Universidad** | Universidad Privada San Juan Bautista |
+| **Carrera** | Medicina Humana |
+| **Curso** | Métodos Estadísticos |
+| **Año académico** | 2026 |
+| **Lenguaje del script** | R |
+
+## Tema de investigación
+Caracterización clínica, bioquímica, de biomarcadores y de enfermedad renal en pacientes del conjunto de datos de hemodiálisis (`s13_hemodialisis.csv`).
+
+## Descripción del proyecto
+Este repositorio reúne de forma reproducible la preparación, control de calidad, análisis estadístico descriptivo e inferencial y visualización de datos de la base `s13_hemodialisis.csv` ($n = 160$ registros y $55$ variables)[cite: 7, 10, 19].
 
 ## Objetivo general
-
-Sistematizar los procedimientos de análisis estadístico para facilitar la interpretación, organización y reproducción de los resultados.
+Sistematizar y reproducir el análisis estadístico de las variables clínicas, hematológicas, bioquímicas y urinarias en pacientes clasificados según `Enfermedad_Renal`[cite: 10].
 
 ## Objetivos específicos
+- Verificar la estructura y completitud de la base de datos `s13_hemodialisis.csv`[cite: 10, 12, 19].
+- Detectar y documentar valores atípicos o inconsistencias clínicas (como valores negativos en `PCR`, `BNP` y `Volumen_Urina`).
+- Describir las características demográficas, antropométricas y de laboratorio de la muestra ($n = 160$).
+- Evaluar normalidad y comparar variables clínicas seleccionadas entre los grupos de `Enfermedad_Renal` (*Glomerulonephritis*, *Diabetic Nephropathy* y *Hypertensive Nephrosclerosis*).
+- Exportar tablas de resultados y gráficos estadísticos en `resultados/` y `graficos/`[cite: 10, 14, 15, 16].
 
-Organizar y preparar bases de datos.
+## Estructura del repositorio
+| Carpeta | Contenido |
+| :--- | :--- |
+| `datos` | Base de datos original (`s13_hemodialisis.csv`) y documentación de origen[cite: 11, 12, 19] |
+| `documentos` | Documentación metodológica y diccionario de las 55 variables[cite: 11, 17] |
+| `graficos` | Gráficos estadísticos en formato `.png` generados en R[cite: 11, 16] |
+| `resultados` | Tablas descriptivas y de contrastes estadísticos en `.csv`[cite: 11, 14, 15] |
+| `scripts` | Script reproducible en R (`01_analisis_hemodialisis.R`)[cite: 11, 14] |
 
--Aplicar métodos estadísticos descriptivos e inferenciales.
+## Metodología estadística
+1. Carga de `s13_hemodialisis.csv` ($160$ filas $\times$ $55$ columnas) y configuración de factores (`Sexo`, `Enfermedad_Renal`)[cite: 14, 19].
+2. Revisión de datos faltantes y detección de valores negativos en variables estrictamente no negativas (`PCR`, `BNP`, `Volumen_Urina`).
+3. Cálculo de estadísticos descriptivos globales y por grupo diagnóstico (media, DE, mediana, RIC y frecuencias)[cite: 10, 15].
+4. Prueba de normalidad de Shapiro-Wilk y comparación entre grupos de `Enfermedad_Renal` mediante prueba de Kruskal-Wallis[cite: 10, 15].
+5. Generación y guardado de gráficos en `graficos/` y tablas en `resultados/`[cite: 10, 15, 16].
 
-- Elaborar tablas y gráficos estadísticos.
+## Principales resultados
+| Indicador | Resultado |
+| :--- | :--- |
+| **Total de registros / variables** | 160 pacientes / 55 variables |
+| **Edad** | Media 56.52 ± 9.19 años (Mediana 55.16; RIC 13.69) |
+| **Sexo** | Masculino: 88 (55.00%) \| Femenino: 72 (45.00%) |
+| **Glomerulonephritis** | 63 pacientes (39.38%) |
+| **Diabetic Nephropathy** | 49 pacientes (30.62%) |
+| **Hypertensive Nephrosclerosis** | 48 pacientes (30.00%) |
+| **IMC** | Media 24.42 ± 4.81 kg/m² (Mediana 24.22) |
+| **Hemoglobina** | Media 12.98 ± 1.67 g/dL (Mediana 13.07) |
+| **Creatinina / BUN** | Creatinina: media 1.34 ± 0.45 mg/dL \| BUN: media 18.61 ± 5.64 mg/dL |
+| **Valores negativos detectados** | `PCR` (4 registros), `BNP` (4 registros), `Volumen_Urina` (1 registro) |
 
-Interpretar los resultados obtenidos.
+## Herramientas utilizadas
+- GitHub para control de versiones y organización del proyecto[cite: 7, 11].
+- Lenguaje **R** (`tidyverse`, `ggplot2`, `readr`, `forcats`) en RStudio[cite: 14].
 
-Documentar los procedimientos de análisis.
+## Consideraciones éticas
+- Finalidad estrictamente académica para el curso de Métodos Estadísticos (UPSJB)[cite: 21, 35].
+- Datos anonimizados identificados únicamente por `id` numérico, sin información personal sensible.
+- Conservación íntegra de `s13_hemodialisis.csv` en `datos/`[cite: 12, 19].
 
-## Metodología
+## Estado del proyecto
+En desarrollo[cite: 10].
 
-1. Recolección de datos.
-2. Limpieza y preparación de datos.
-3. Análisis estadístico descriptivo.
-4. Análisis estadístico inferencial
-5 .Visualización de resultados
-6.interpretación y conclusiones
 
-##Estado del proyecto en desarrollo 
