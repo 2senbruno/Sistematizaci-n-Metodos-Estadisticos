@@ -9,7 +9,7 @@
 | **Universidad** | Universidad Privada San Juan Bautista |
 | **Carrera** | Medicina Humana |
 | **Curso** | Métodos Estadísticos |
-| **Profesor** | Métodos Estadísticos |
+| **Profesor** | Segundo Vicente Castro López |
 | **Año académico** | 2026 |
 | **Lenguaje del script** | R |
 
