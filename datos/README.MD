@@ -1,10 +1,14 @@
+
 # Bases de datos
-Esta carpeta contiene las bases de datos utilizadas
-para el desarrollo del análisis estadístico.
+
+Esta carpeta contiene la base de datos empleada en el análisis estadístico del proyecto[cite: 12].
+
+## Contenido
+- `s13_hemodialisis.csv`: 160 registros y 55 variables clínicas, bioquímicas y urinarias[cite: 12, 19].
+
 ## Formatos de archivos
-Excel(.xlsx)
-CSV (.csv
-- SPSS (.sav)
+- CSV (`.csv`)[cite: 12]
+
 ## Consideraciones
-Los datos deben estar organizados, verificados
-y preparados antes de realizar el análisis estadístico.
+- No se altera el archivo original para mantener la reproducibilidad[cite: 12].
+- Se documentan valores negativos en `PCR` (4), `BNP` (4) y `Volumen_Urina` (1) para su tratamiento en el script de R.
