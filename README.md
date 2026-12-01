@@ -98,4 +98,4 @@ Sistematizar y reproducir el análisis estadístico de las variables clínicas, 
 
 | Aspecto | Estado |
 | :--- | :--- |
-| **Avance general** | En desarrollo |
+| **Avance general** | finalizado |
